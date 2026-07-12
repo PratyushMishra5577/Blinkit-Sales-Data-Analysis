@@ -1,5 +1,7 @@
 # 🛒 BlinkIT Grocery Sales Analysis Dashboard
 
+![image alt](https://github.com/PratyushMishra5577/Blinkit-Sales-Data-Analysis/blob/73fff3a7bc6827d186bf0670fde3081c8cf1b36b/Screenshot%202026-07-12%20114415.png)
+
 ## 📌 Project Overview
 
 The **BlinkIT Grocery Sales Analysis Dashboard** is a business intelligence project developed using **Power BI** to analyze grocery sales performance and generate actionable insights. The dashboard provides an interactive view of sales trends, customer preferences, outlet performance, and product category analysis, helping businesses make data-driven decisions.
